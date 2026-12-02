@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="mk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VisionEngineering — веб-страници, софтвер и мрежи</title>
+  <meta name="description" content="VisionEngineering изработува веб-страници и софтвер по нарачка, поставува мрежни кабли, LAN и Wi-Fi и нуди IT сервис за бизниси низ цела Македонија.">
+  <meta name="theme-color" content="#1d4ed8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VisionEngineering — веб-страници, софтвер и мрежи">
+  <meta property="og:description" content="Веб-страници, софтвер по нарачка, мрежни кабли и IT сервис за бизниси низ цела Македонија.">
+  <meta property="og:locale" content="mk_MK">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap&subset=cyrillic" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Прескокни до содржината</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="VisionEngineering">
+        <img src="favicon.svg" alt="" width="42" height="42">
+        <span>Vision<strong>Engineering</strong></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only" data-i18n="menu">Мени</span>
+        <span class="menu-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#services" data-i18n="nav.services">Услуги</a>
+        <a href="#process" data-i18n="nav.process">Како работиме</a>
+        <a href="#projects" data-i18n="nav.projects">Проекти</a>
+        <a href="#about" data-i18n="nav.about">За нас</a>
+        <a href="#contact" class="btn btn-small" data-i18n="nav.contact">Контакт</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="mk" aria-pressed="true">МК</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Софтвер · Веб · Мрежи</p>
+          <h1 data-i18n="hero.title">Технологија што работи за вашиот бизнис</h1>
+          <p class="lead" data-i18n="hero.lead">Изработуваме веб-страници и софтвер по нарачка, поставуваме мрежи и се грижиме вашите компјутери да работат без застој. На едно место, низ цела Македонија.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn" data-i18n="hero.cta">Побарајте понуда</a>
+            <a href="#services" class="btn btn-ghost" data-i18n="hero.secondary">Нашите услуги</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <svg viewBox="0 0 320 260" class="network-art">
+            <g class="links">
+              <line x1="160" y1="130" x2="60" y2="50"/>
+              <line x1="160" y1="130" x2="270" y2="60"/>
+              <line x1="160" y1="130" x2="50" y2="200"/>
+              <line x1="160" y1="130" x2="260" y2="210"/>
+              <line x1="60" y1="50" x2="270" y2="60"/>
+              <line x1="50" y1="200" x2="260" y2="210"/>
+            </g>
+            <circle class="node node-main" cx="160" cy="130" r="30"/>
+            <circle class="node" cx="60" cy="50" r="16"/>
+            <circle class="node" cx="270" cy="60" r="16"/>
+            <circle class="node" cx="50" cy="200" r="16"/>
+            <circle class="node" cx="260" cy="210" r="16"/>
+            <path class="node-icon" d="M146 124h28v16h-28z M156 140h8v6h-8z M150 146h20"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 data-i18n="services.title">Услуги</h2>
+        <p class="section-lead" data-i18n="services.lead">Од првиот мрежен кабел до последниот ред код, сè добивате од еден човек кој одговара за целата работа.</p>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M7 21h10"/></svg>
+            </div>
+            <h3 data-i18n="services.web.title">Веб-страници</h3>
+            <p data-i18n="services.web.text">Модерни, брзи страници што работат на мобилен, со основно SEO за да ве најдат на Google. Хостирање и одржување по желба.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+            </div>
+            <h3 data-i18n="services.software.title">Софтвер по нарачка</h3>
+            <p data-i18n="services.software.text">Програми прилагодени на вашата работа: евиденција, залиха, нарачки, извештаи. Без плаќање за функции што не ви требаат.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/></svg>
+            </div>
+            <h3 data-i18n="services.network.title">Мрежни кабли и LAN</h3>
+            <p data-i18n="services.network.text">Поставување мрежни кабли, приклучоци, рутери и Wi-Fi во канцеларии, локали и домови. Уредна инсталација и стабилен интернет.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg>
+            </div>
+            <h3 data-i18n="services.support.title">Сервис и одржување</h3>
+            <p data-i18n="services.support.text">Поправка и подесување на компјутери и принтери, инсталација на програми и IT поддршка за мали фирми.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section section-alt">
+      <div class="container">
+        <h2 data-i18n="process.title">Како работиме</h2>
+        <ol class="steps">
+          <li>
+            <h3 data-i18n="process.1.title">Разговор</h3>
+            <p data-i18n="process.1.text">Ни кажувате што ви треба. Прашуваме сè што е важно, без технички жаргон.</p>
+          </li>
+          <li>
+            <h3 data-i18n="process.2.title">Понуда</h3>
+            <p data-i18n="process.2.text">Добивате јасна понуда со цена и рок. Без скриени трошоци.</p>
+          </li>
+          <li>
+            <h3 data-i18n="process.3.title">Изработка</h3>
+            <p data-i18n="process.3.text">Работиме и ве известуваме во текот. Може да коментирате пред сè да биде готово.</p>
+          </li>
+          <li>
+            <h3 data-i18n="process.4.title">Предавање и поддршка</h3>
+            <p data-i18n="process.4.text">Ви предаваме сè и ви објаснуваме како се користи. Остануваме тука ако нешто затреба.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 data-i18n="projects.title">Проекти</h2>
+        <p class="section-lead" data-i18n="projects.lead">Веб-страници, апликации и системи што сме ги изработиле.</p>
+        <div class="cards projects">
+          <a class="card project" href="https://podovipanovski.pages.dev/" target="_blank" rel="noopener">
+            <span class="tag" data-i18n="projects.tag.website3">Веб-страница · МК / EN / SQ</span>
+            <h3>Подови Пановски</h3>
+            <p data-i18n="projects.podovi">Страница за фирма за подови на три јазици, со галерија на изведени работи, контакт преку Viber и пријава на Google и Bing.</p>
+            <span class="project-link" data-i18n="projects.visit">Погледни ја страницата →</span>
+          </a>
+          <article class="card project">
+            <span class="tag" data-i18n="projects.tag.website">Веб-страница</span>
+            <h3 data-i18n="projects.kms.title">Клима уреди и топлински пумпи</h3>
+            <p data-i18n="projects.kms">Страница за фирма за клима уреди и топлински пумпи во Скопје, од проект до сервис.</p>
+          </article>
+          <article class="card project">
+            <span class="tag">Next.js · TypeScript · React Native</span>
+            <h3>SmartBus</h3>
+            <p data-i18n="projects.smartbus">Систем за автобуска флота: линии и распоред, GPS следење во живо, апликација за возачи, трошоци, понуди и фактури.</p>
+          </article>
+          <article class="card project">
+            <span class="tag">Node.js · FinTech</span>
+            <h3>Insights</h3>
+            <p data-i18n="projects.insights">Модул за банкарски апликации: категоризација на трошоци, буџети, претплати и прогноза до платата.</p>
+          </article>
+          <article class="card project">
+            <span class="tag">ASP.NET Core · SQL Server</span>
+            <h3 data-i18n="projects.musiclab.title">Систем за музичко училиште</h3>
+            <p data-i18n="projects.musiclab">Ученици, наставници и улоги, фактури во PDF, QR кодови и извештаи во Excel.</p>
+          </article>
+          <a class="card project" href="https://github.com/FilipStavrovski/YumBlazor" target="_blank" rel="noopener">
+            <span class="tag">C# · Blazor · .NET</span>
+            <h3>YumBlazor</h3>
+            <p data-i18n="projects.yumblazor">Веб-апликација изработена со Blazor и .NET.</p>
+          </a>
+          <a class="card project" href="https://github.com/FilipStavrovski/Estimator" target="_blank" rel="noopener">
+            <span class="tag">HTML · CSS</span>
+            <h3>Cost Estimator</h3>
+            <p data-i18n="projects.estimator">Интерфејс за пресметка на цена по пакети.</p>
+          </a>
+          <a class="card project" href="https://github.com/FilipStavrovski/FINAL-EXAM" target="_blank" rel="noopener">
+            <span class="tag">Python · Data Science</span>
+            <h3>Applied Data Science Capstone</h3>
+            <p data-i18n="projects.datascience">Анализа на податоци и модели за предвидување.</p>
+          </a>
+        </div>
+        <p class="more-link"><a href="https://github.com/FilipStavrovski" target="_blank" rel="noopener" data-i18n="projects.more">Сите проекти на GitHub →</a></p>
+      </div>
+    </section>
+
+    <section id="about" class="section section-alt">
+      <div class="container about">
+        <div>
+          <h2 data-i18n="about.title">За нас</h2>
+          <p data-i18n="about.p1">VisionEngineering е нов, мал тим предводен од Филип Ставровски, програмер што изработува веб-апликации, бизнис-страници и поголеми системи.</p>
+          <p data-i18n="about.p2">Покрај софтверот, поставуваме и мрежи, па не мора да барате посебни луѓе за веб-страница, програм и интернет. Се договарате со еден човек, кој ја води целата работа до крај.</p>
+        </div>
+        <ul class="values">
+          <li data-i18n="about.v1">Јасна цена и рок однапред</li>
+          <li data-i18n="about.v2">Работиме низ цела Македонија</li>
+          <li data-i18n="about.v3">Поддршка на македонски и англиски</li>
+          <li data-i18n="about.v4">Безбедност и уредност на прво место</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container contact">
+        <div>
+          <h2 data-i18n="contact.title">Контакт</h2>
+          <p data-i18n="contact.lead">Опишете што ви треба и ќе ви одговориме со понуда. Разговорот и понудата се бесплатни.</p>
+          <p class="contact-email">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            <a href="mailto:visionengineeringsk@outlook.com">visionengineeringsk@outlook.com</a>
+          </p>
+        </div>
+
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="field">
+            <label for="cf-name" data-i18n="form.name">Име и презиме / фирма</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="100">
+          </div>
+          <div class="field">
+            <label for="cf-email" data-i18n="form.email">Е-маил</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="150">
+          </div>
+          <div class="field">
+            <label for="cf-service" data-i18n="form.service">Услуга</label>
+            <select id="cf-service" name="service">
+              <option value="web" data-i18n="services.web.title">Веб-страници</option>
+              <option value="software" data-i18n="services.software.title">Софтвер по нарачка</option>
+              <option value="network" data-i18n="services.network.title">Мрежни кабли и LAN</option>
+              <option value="support" data-i18n="services.support.title">Сервис и одржување</option>
+              <option value="other" data-i18n="form.other">Друго</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cf-message" data-i18n="form.message">Порака</label>
+            <textarea id="cf-message" name="message" rows="5" required maxlength="2000"></textarea>
+          </div>
+          <p class="form-error" id="cf-error" role="alert" hidden></p>
+          <button type="submit" class="btn" data-i18n="form.submit">Испрати порака</button>
+          <p class="form-note" data-i18n="form.note">Со клик се отвора вашата е-маил апликација со подготвена порака.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> VisionEngineering</span>
+      <span data-i18n="footer.tagline">Софтвер · Веб · Мрежи — Македонија</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
